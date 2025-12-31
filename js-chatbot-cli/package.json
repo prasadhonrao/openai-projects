@@ -25,7 +25,7 @@
   "dependencies": {
     "colors": "^1.4.0",
     "dotenv": "^16.3.1",
-    "openai": "^3.3.0",
+    "openai": "^5.20.1",
     "readline-sync": "^1.4.10"
   }
 }
